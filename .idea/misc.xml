@@ -8,7 +8,7 @@
   "westProfiles": {
     "West": {
       "westExecutable": "/home/socrates/zephyr_workspace/.venv/bin/west",
-      "boardName": "nucleo_f401re/stm32f401xe"
+      "boardName": "esp32_devkitc/esp32/procpu"
     }
   }
 }]]></component>
